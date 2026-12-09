@@ -991,6 +991,21 @@
     .modal-box h3{font-size:2rem;color:var(--blue);margin-bottom:.9rem}
     .modal-box p,.modal-box li{line-height:1.75;color:#3a5a6a}
     .modal-box ul{padding-left:1.1rem;margin-bottom:1rem}
+    .process-lead{background:#f3f8fa;border-left:4px solid var(--orange);border-radius:.75rem;padding:1rem 1.25rem;margin-bottom:1.5rem}
+    .process-steps{list-style:none;padding:0;margin:0 0 1.75rem;counter-reset:step;display:grid;gap:.85rem}
+    .process-steps li{counter-increment:step;display:grid;grid-template-columns:2.1rem 1fr;gap:.9rem;align-items:start;line-height:1.55}
+    .process-steps li::before{content:counter(step);width:2.1rem;height:2.1rem;border-radius:999px;background:var(--blue);color:#fff;font-weight:800;font-size:.9rem;display:flex;align-items:center;justify-content:center}
+    .process-steps strong{display:block;color:var(--blue)}
+    .process-steps span{display:block;color:#3a5a6a}
+    .process-more-title{color:var(--blue);margin:0 0 .6rem}
+    .process-more{display:grid;gap:.6rem}
+    .process-more details{border:1.5px solid var(--line);border-radius:1rem;padding:.9rem 1.1rem}
+    .process-more summary{cursor:pointer;font-weight:800;color:var(--blue);list-style:none}
+    .process-more summary::-webkit-details-marker{display:none}
+    .process-more summary::after{content:"+";float:right;color:var(--orange);font-weight:800}
+    .process-more details[open] summary::after{content:"−"}
+    .process-more details>:not(summary){margin-top:.75rem}
+    .process-more details>:last-child{margin-bottom:0}
     .legal-section{padding-top:clamp(2.5rem,5vw,4rem)}
     .legal-card{background:#fff;border:1.5px solid var(--line);border-radius:2rem;padding:clamp(1.75rem,4vw,2.75rem);box-shadow:0 14px 40px rgba(1,80,109,.045)}
     .legal-card p{line-height:1.75;margin-bottom:1rem}
@@ -3263,46 +3278,70 @@ Ring 36 16 36 16
 <div aria-labelledby="processTitle" aria-modal="true" class="modal-box" role="dialog">
 <button aria-label="Luk" class="modal-close" data-close-modal="" onclick="closeAllModals()" type="button">✕</button>
 <h3 id="processTitle">Certificeringsprocessen og upartiskhed</h3>
-<p>Avancert planlægger og gennemfører audits af ledelsessystemer for virksomheder i Danmark, Grønland og andre lande. Certificeringsbeslutningen træffes af AAA Certification AB (A3Cert), der er akkrediteret af SWEDAC, og træffes af personer, der ikke har deltaget i den pågældende audit. A3Cert udsteder certifikatet.</p>
-<h4 style="color:var(--blue);margin-top:1.5rem;margin-bottom:.5rem;">Tildeling af certificering</h4>
-<ul>
-<li><strong>Ansøgning og tilbud:</strong> Ud fra oplysninger om organisation, lokationer, antal medarbejdere og standarder beregnes audittiden efter IAF MD 5:2023, MD 11:2023 og MD 1:2023.</li>
-<li><strong>Fase 1-audit:</strong> Gennemgang af dokumentation og vurdering af, om virksomheden er klar til fase 2.</li>
-<li><strong>Fase 2-audit:</strong> Vurdering af, om ledelsessystemet er implementeret og virker effektivt.</li>
-<li><strong>Certificeringsbeslutning:</strong> Når eventuelle større afvigelser er lukket, træffes beslutning om certificering. Certifikatet gælder i tre år.</li>
-</ul>
-<h4 style="color:var(--blue);margin-top:1.5rem;margin-bottom:.5rem;">Opretholdelse og fornyelse</h4>
-<p>Certificeringen opretholdes gennem årlige opfølgningsaudits. Før certifikatet udløber, gennemføres en recertificeringsaudit, og der træffes en ny certificeringsbeslutning.</p>
-<h4 style="color:var(--blue);margin-top:1.5rem;margin-bottom:.5rem;">Afslag, suspension, genoprettelse og tilbagekaldelse</h4>
+<p class="process-lead"><strong>Kort fortalt:</strong> Vi auditerer virksomheder i Danmark, Grønland og andre lande. Certificeringsbeslutningen træffes af AAA Certification AB (A3Cert), der er akkrediteret af SWEDAC, og af personer, der ikke har deltaget i jeres audit. A3Cert udsteder certifikatet, som gælder i tre år.</p>
+<ol class="process-steps">
+<li><div><strong>Tilbud</strong><span>Audittiden beregnes ud fra organisation, lokationer, antal medarbejdere og standarder efter IAF MD 5:2023, MD 11:2023 og MD 1:2023.</span></div></li>
+<li><div><strong>Fase 1-audit</strong><span>Vi gennemgår jeres dokumentation og vurderer, om I er klar til fase 2.</span></div></li>
+<li><div><strong>Fase 2-audit</strong><span>Vi vurderer, om ledelsessystemet er implementeret og virker effektivt.</span></div></li>
+<li><div><strong>Certificeringsbeslutning</strong><span>Når eventuelle større afvigelser er lukket, træffes beslutningen. Certifikatet gælder i tre år.</span></div></li>
+<li><div><strong>Årlig opfølgning</strong><span>Certificeringen opretholdes med en opfølgningsaudit hvert år.</span></div></li>
+<li><div><strong>Fornyelse</strong><span>Før certifikatet udløber, gennemføres en recertificeringsaudit, og der træffes en ny certificeringsbeslutning.</span></div></li>
+</ol>
+<h4 class="process-more-title">Læs mere</h4>
+<div class="process-more">
+<details>
+<summary>Afslag, suspension og tilbagekaldelse</summary>
 <ul>
 <li><strong>Afslag:</strong> Opfyldes kravene ikke, fx fordi større afvigelser ikke lukkes inden for fristen, kan certificering afslås. I får en begrundelse og kan appellere beslutningen.</li>
-<li><strong>Suspension:</strong> Certificeringen kan suspenderes, hvis kravene ikke længere opfyldes, hvis en opfølgningsaudit ikke gennemføres til tiden, eller ved manglende betaling. Under suspension må certificeringen ikke markedsføres.</li>
-<li><strong>Genoprettelse:</strong> Når årsagen til suspensionen er løst og verificeret, genoprettes certificeringen.</li>
-<li><strong>Tilbagekaldelse:</strong> Løses årsagen ikke inden for den fastsatte frist, eller ved grov misligholdelse eller konkurs, tilbagekaldes certificeringen.</li>
+<li><strong>Suspension:</strong> Hvis kravene ikke længere opfyldes, hvis en opfølgningsaudit ikke gennemføres til tiden, eller ved manglende betaling. Under suspension må certificeringen ikke markedsføres.</li>
+<li><strong>Genoprettelse:</strong> Når årsagen til suspensionen er løst og verificeret.</li>
+<li><strong>Tilbagekaldelse:</strong> Hvis årsagen ikke løses inden for den fastsatte frist, eller ved grov misligholdelse eller konkurs.</li>
 </ul>
-<h4 style="color:var(--blue);margin-top:1.5rem;margin-bottom:.5rem;">Udvidelse og indskrænkning af omfang</h4>
-<p>Ønsker I at udvide certificeringens omfang, fx med nye lokationer eller aktiviteter, vurderer vi ansøgningen og gennemfører den audit, der er nødvendig. Omfanget indskrænkes, hvis dele af virksomheden ikke længere opfylder kravene.</p>
-<h4 style="color:var(--blue);margin-top:1.5rem;margin-bottom:.5rem;">Overførsel fra et andet certificeringsorgan (transfer)</h4>
-<p>Har I et gyldigt, akkrediteret certifikat fra et andet certificeringsorgan, kan det overføres til os, også midt i certificeringscyklussen. Før overførslen gennemgår vi jeres certifikat og de seneste auditrapporter. Vi kontrollerer bl.a., at certifikatet er gyldigt og akkrediteret, at omfanget ligger inden for det, vi kan certificere, at eventuelle større afvigelser er lukket, og hvordan eventuelle klager er håndteret. Et suspenderet certifikat kan ikke overføres. Når gennemgangen er godkendt, træffes certificeringsbeslutningen, og der udstedes et nyt certifikat, der følger den eksisterende certificeringscyklus.</p>
-<h4 style="color:var(--blue);margin-top:1.5rem;margin-bottom:.5rem;">Politik for upartiskhed</h4>
-<p>Avancerts ledelse forstår og forpligter sig til at overholde de krav om integritet, uafhængighed og upartiskhed, der stilles til et certificeringsorgan. Gennem objektivitet, upartiskhed og uafhængighed på alle niveauer bevares troværdigheden af de certifikater, der udstedes. Vi har procedurer og en adfærdskodeks (Code of Conduct), der sikrer, at alle aktiviteter udføres upartisk og uafhængigt. Kommercielle, økonomiske eller andre former for pres må ikke have indflydelse på upartiskheden.</p>
-<p>Avancert udfører udelukkende certificering og tilbyder ikke rådgivning, undervisning eller interne audits. Vi har ingen organiserede samarbejder med konsulenter og giver dem ingen pengebidrag for at anbefale os.</p>
-<p>Ledelsen identificerer, analyserer og dokumenterer løbende alle potentielle risici for upartiskheden i en struktureret risikovurdering, som overvåges uafhængigt af Det Rådgivende Råd. Identificeres en risiko, iværksættes der straks korrigerende handlinger, og certificering udføres ikke, medmindre risikoen kan fjernes eller reduceres til et acceptabelt niveau.</p>
-<h4 style="color:var(--blue);margin-top:1.5rem;margin-bottom:.5rem;">Brug af certifikat og certificeringsmærke</h4>
-<p>Certificerede virksomheder må bruge certificeringsmærket og henvise til certificeringen, fx i markedsføring, på hjemmesiden og i tilbud, når disse regler følges:</p>
+</details>
+<details>
+<summary>Udvidelse og indskrænkning af omfang</summary>
+<p>Vil I udvide certificeringen, fx med nye lokationer eller aktiviteter, vurderer vi ansøgningen og gennemfører den audit, der er nødvendig. Omfanget indskrænkes, hvis dele af virksomheden ikke længere opfylder kravene.</p>
+</details>
+<details>
+<summary>Skift fra et andet certificeringsorgan (transfer)</summary>
+<p>Et gyldigt, akkrediteret certifikat fra et andet certificeringsorgan kan overføres til os, også midt i certificeringscyklussen. Før overførslen gennemgår vi jeres certifikat og de seneste auditrapporter og kontrollerer bl.a.:</p>
+<ul>
+<li>at certifikatet er gyldigt og akkrediteret</li>
+<li>at omfanget ligger inden for det, vi kan certificere</li>
+<li>at eventuelle større afvigelser er lukket</li>
+<li>hvordan eventuelle klager er håndteret</li>
+</ul>
+<p>Et suspenderet certifikat kan ikke overføres. Når gennemgangen er godkendt, træffes certificeringsbeslutningen, og der udstedes et nyt certifikat, der følger den eksisterende certificeringscyklus.</p>
+</details>
+<details>
+<summary>Politik for upartiskhed</summary>
+<p>Avancerts ledelse forpligter sig til at overholde kravene om integritet, uafhængighed og upartiskhed på alle niveauer. Det er det, der gør de udstedte certifikater troværdige.</p>
+<ul>
+<li>Vi udfører udelukkende certificering og tilbyder ikke rådgivning, undervisning eller interne audits.</li>
+<li>Vi har ingen organiserede samarbejder med konsulenter og giver dem ingen pengebidrag for at anbefale os.</li>
+<li>Kommercielt, økonomisk eller andet pres må ikke påvirke upartiskheden. Det sikrer vores procedurer og adfærdskodeks (Code of Conduct).</li>
+<li>Ledelsen vurderer og dokumenterer løbende risici for upartiskheden, og Det Rådgivende Råd overvåger arbejdet uafhængigt. Identificeres en risiko, handler vi straks. Kan risikoen ikke fjernes eller reduceres til et acceptabelt niveau, udføres certificeringen ikke.</li>
+</ul>
+</details>
+<details>
+<summary>Brug af certifikat og certificeringsmærke</summary>
+<p>I må bruge certificeringsmærket og henvise til certificeringen, fx i markedsføring, på hjemmesiden og i tilbud, når I følger disse regler:</p>
 <ul>
 <li>Det skal fremgå tydeligt, hvad der er certificeret (ledelsessystem og standard), og hvilket certificeringsorgan der har udstedt certifikatet.</li>
-<li>Mærket må ikke anvendes på produkter eller produktemballage eller på anden måde, der kan opfattes som en certificering af et produkt.</li>
-<li>Mærket må ikke anvendes på laboratorie-, kalibrerings- eller inspektionsrapporter eller -certifikater.</li>
-<li>Der må kun henvises til de aktiviteter og lokaliteter, som certificeringen omfatter, og certifikatet må ikke bruges på en misvisende måde.</li>
+<li>Mærket må ikke bruges på produkter eller produktemballage eller på en måde, der kan opfattes som en produktcertificering.</li>
+<li>Mærket må ikke bruges på laboratorie-, kalibrerings- eller inspektionsrapporter eller -certifikater.</li>
+<li>Der må kun henvises til de aktiviteter og lokaliteter, som certificeringen omfatter, og certifikatet må ikke bruges misvisende.</li>
 <li>Ved suspension eller tilbagetrækning skal al henvisning til certificeringen ophøre. Indskrænkes omfanget, skal markedsføringsmaterialet rettes.</li>
 </ul>
 <p>Misvisende brug kan føre til krav om korrektion, suspension eller tilbagetrækning af certificeringen.</p>
-<h4 style="color:var(--blue);margin-top:1.5rem;margin-bottom:.5rem;">Forespørgsler om information</h4>
-<p>Alle kan kontakte os med spørgsmål om vores certificeringsaktiviteter, fx om processen, priser, de geografiske områder vi arbejder i, eller status for en certificering. Skriv til <a href="mailto:info@avancert.dk" style="color:var(--orange);">info@avancert.dk</a> eller ring 36 16 36 16, så svarer vi hurtigst muligt. Anmodninger om status for en bestemt certificering skal ske skriftligt, og oplysninger om en bestemt kunde udleveres kun i det omfang, akkrediteringsreglerne tillader det. Klager og anker behandles efter proceduren under "Klager og appeller".</p>
-<h4 style="color:var(--blue);margin-top:1.5rem;margin-bottom:.5rem;">Bekræft et certifikats gyldighed</h4>
-<p>Gyldigheden af certifikater for ledelsessystemer kan kontrolleres i den internationale database <a href="https://www.iafcertsearch.org/" rel="noopener" target="_blank" style="color:var(--orange);">IAF CertSearch</a> og via <a href="https://a3cert.com/om-oss/utfardade-certifikat/" rel="noopener" target="_blank" style="color:var(--orange);">A3Certs oversigt over udstedte certifikater</a>. Som certificeret virksomhed er jeres navn, land, standard, certificeringens omfang og status derfor offentligt tilgængelige.</p>
-<p>Alle kan også få oplyst, om et certifikat udstedt gennem Avancert er gyldigt, suspenderet eller tilbagetrukket, og hvilket omfang det dækker. Send en skriftlig anmodning til <a href="mailto:info@avancert.dk" style="color:var(--orange);">info@avancert.dk</a>.</p>
+</details>
+<details>
+<summary>Spørgsmål og tjek af et certifikat</summary>
+<p>Har I spørgsmål om processen, priser, de geografiske områder vi arbejder i, eller status for en certificering, så skriv til <a href="mailto:info@avancert.dk" style="color:var(--orange);">info@avancert.dk</a> eller ring 36 16 36 16. Anmodninger om status for en bestemt certificering skal ske skriftligt, og oplysninger om en bestemt kunde udleveres kun i det omfang, akkrediteringsreglerne tillader det.</p>
+<p>Et certifikats gyldighed kan tjekkes i <a href="https://www.iafcertsearch.org/" rel="noopener" target="_blank" style="color:var(--orange);">IAF CertSearch</a> og i <a href="https://a3cert.com/om-oss/utfardade-certifikat/" rel="noopener" target="_blank" style="color:var(--orange);">A3Certs oversigt over udstedte certifikater</a>. Som certificeret virksomhed er jeres navn, land, standard, certificeringens omfang og status derfor offentligt tilgængelige. Alle kan også skriftligt bede os oplyse, om et certifikat udstedt gennem Avancert er gyldigt, suspenderet eller tilbagetrukket, og hvilket omfang det dækker.</p>
+<p>Klager og appeller behandles efter proceduren under "Klager og appeller".</p>
+</details>
+</div>
 </div>
 </div>
 <div class="modal-overlay" id="complaintModal">
