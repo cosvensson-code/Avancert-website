@@ -991,7 +991,10 @@
     .modal-box h3{font-size:2rem;color:var(--blue);margin-bottom:.9rem}
     .modal-box p,.modal-box li{line-height:1.75;color:#3a5a6a}
     .modal-box ul{padding-left:1.1rem;margin-bottom:1rem}
-    .process-lead{background:#f3f8fa;border-left:4px solid var(--orange);border-radius:.75rem;padding:1rem 1.25rem;margin-bottom:1.5rem}
+    .modal-box p{margin-bottom:1rem}
+    .modal-box li+li{margin-top:.4rem}
+    .modal-box>:last-child{margin-bottom:0}
+    .modal-box .process-lead{background:#f3f8fa;border-left:4px solid var(--orange);border-radius:.75rem;padding:1rem 1.25rem;margin-bottom:1.5rem}
     .process-steps{list-style:none;padding:0;margin:0 0 1.75rem;counter-reset:step;display:grid;gap:.85rem}
     .process-steps li{counter-increment:step;display:grid;grid-template-columns:2.1rem 1fr;gap:.9rem;align-items:start;line-height:1.55}
     .process-steps li::before{content:counter(step);width:2.1rem;height:2.1rem;border-radius:999px;background:var(--blue);color:#fff;font-weight:800;font-size:.9rem;display:flex;align-items:center;justify-content:center}
@@ -3349,7 +3352,9 @@ Ring 36 16 36 16
 <button aria-label="Luk" class="modal-close" data-close-modal="" onclick="closeAllModals()" type="button">✕</button>
 <h3 id="complaintTitle">Klager og appeller</h3>
 <p>Fuld uafhængighed er et grundlæggende krav for os som certificeringsorgan. Feedback, klager og appeller håndteres med respekt, grundighed og uvildighed.</p>
-<p>Klager kan sendes til Avancert via e-mail eller via avancert.dk. Vi bekræfter modtagelsen, registrerer klagen og vurderer, om den vedrører vores certificeringsaktiviteter. Klagen undersøges og afgøres af en person, som ikke har været involveret i den sag, klagen handler om. Vi holder klageren orienteret undervejs og giver formel besked, når behandlingen er afsluttet. Appeller af en certificeringsbeslutning behandles på samme måde og afgøres af en person, som ikke har været involveret i den beslutning, der appelleres. Hvis I ikke er tilfredse med løsningen, kan sagen henvises til Det Rådgivende Råd. Certifikater udstedes af <a href="https://www.a3cert.com" rel="noopener" target="_blank">AAA Certification AB (A3Cert)</a>, der er akkrediteret af SWEDAC og opretholder et uafhængigt upartiskhedsudvalg i overensstemmelse med ISO/IEC 17021-1.</p>
+<p>Klager kan sendes til Avancert via e-mail eller via avancert.dk. Vi bekræfter modtagelsen, registrerer klagen og vurderer, om den vedrører vores certificeringsaktiviteter. Klagen undersøges og afgøres af en person, som ikke har været involveret i den sag, klagen handler om. Vi holder klageren orienteret undervejs og giver formel besked, når behandlingen er afsluttet.</p>
+<p>Appeller af en certificeringsbeslutning behandles på samme måde og afgøres af en person, som ikke har været involveret i den beslutning, der appelleres. Hvis I ikke er tilfredse med løsningen, kan sagen henvises til Det Rådgivende Råd.</p>
+<p>Certifikater udstedes af <a href="https://www.a3cert.com" rel="noopener" target="_blank">AAA Certification AB (A3Cert)</a>, der er akkrediteret af SWEDAC og opretholder et uafhængigt upartiskhedsudvalg i overensstemmelse med ISO/IEC 17021-1.</p>
 <ul>
 <li><strong>Klage:</strong> ved alvorlige mangler eller forhold, I ønsker undersøgt formelt.</li>
 <li><strong>Appel:</strong> hvis I er utilfredse med en beslutning, fx certificeringsafgørelse eller suspension.</li>
